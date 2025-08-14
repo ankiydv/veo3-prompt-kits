@@ -18,8 +18,9 @@ jobs:
         uses: actions/setup-node@v3
         with:
           node-version: '18'
-
+             
       - name: Run JSON Validator
-  run: |
-    cd veo3-prompt-kits
-    node scripts/validate.js
+        run:  |
+           cd veo3-prompt-kits
+           node scripts/validate.js
+
