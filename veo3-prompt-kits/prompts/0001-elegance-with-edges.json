@@ -1,0 +1,25 @@
+{
+  "title": "Elegance With Edges",
+  "duration_sec": 8,
+  "format": "9:16",
+  "visual": {
+    "setting": "minimal gallery, matte black floor, soft rim light",
+    "subject": "poised figure walking past chrome sculptures",
+    "camera": "slow dolly-in, shallow depth of field",
+    "motion": "cloth sim, subtle hair movement",
+    "color": "muted palette; single specular highlight"
+  },
+  "voiceover": {
+    "text": "Elegance isn\u2019t shy. It just has a spine.",
+    "tone": "calm, confident",
+    "fx": "light plate reverb"
+  },
+  "sound": {
+    "bed": "low analog bass pad",
+    "fx": [
+      "soft heel clicks",
+      "airy shimmer on beat 6"
+    ]
+  },
+  "notes": "Keep color muted; one accent highlight only."
+}

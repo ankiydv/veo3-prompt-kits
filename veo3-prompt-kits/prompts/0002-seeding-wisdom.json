@@ -1,0 +1,25 @@
+{
+  "title": "Seeding Wisdom",
+  "duration_sec": 8,
+  "format": "9:16",
+  "visual": {
+    "setting": "open courtyard at blue hour, lanterns flicker",
+    "subject": "mentor passes a small glowing seed to a younger figure",
+    "camera": "gentle crane drop, slight parallax",
+    "motion": "floating dust motes, cloth sway",
+    "color": "deep blues & warm amber practicals"
+  },
+  "voiceover": {
+    "text": "Teach in a way that outlives your presence.",
+    "tone": "grounded, warm",
+    "fx": "soft tape saturation"
+  },
+  "sound": {
+    "bed": "subtle piano drone",
+    "fx": [
+      "quiet courtyard ambience",
+      "tiny bell when seed glows"
+    ]
+  },
+  "notes": "Avoid heavy text overlays; let the gesture carry meaning."
+}
